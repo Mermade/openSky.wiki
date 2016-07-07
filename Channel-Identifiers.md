@@ -7,13 +7,29 @@ Types
 * 134 - HD
 
 Genres
-* 1 - Factual/Lifestyle?
+* 0 - Undefined
+* 1 - Specialist (Factual/Lifestyle)
 * 2 - Childrens
 * 3 - Entertainment
-* 4 - Music
-* 5 - News/History
-* 6 - Films
+* 4 - Music & Radio
+* 5 - News & Documentaries
+* 6 - Movies
 * 7 - Sports
+
+#### EPG Genres
+* 12 - Entertainment
+* 13 - Lifestyle & Culture
+* 14 - Movies
+* 15 - Sports
+* 16 - News
+* 17 - Documentaries
+* 18 - Kids
+* 19 - Music
+* 21 - Shopping
+* 22 - Religion
+* 23 - International
+* 24 - Gaming & Dating
+* 25 - Specialist
 
 <pre>
 1001,Sky Action,1,6
