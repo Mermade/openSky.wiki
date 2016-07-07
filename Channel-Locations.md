@@ -1,5 +1,7 @@
 ### As of 07/07/2016
 
+#### Location,ChannelId,Title
+
 <pre>
 101,2002,BBC One Lon
 102,2075,BBC Two HD
