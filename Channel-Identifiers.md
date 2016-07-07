@@ -1,3 +1,6 @@
+### Valid as of 07/07/2016
+
+<pre>
 1001,Sky Action
 1003,MUTV HD
 1002,Sky Comedy
@@ -671,3 +674,4 @@
 8604,BBC RB 4
 8606,BBC RB 6
 8611,BBC RB HD
+</pre>
