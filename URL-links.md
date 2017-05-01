@@ -1,0 +1,2 @@
+* http://epgservices.sky.com/tvlistings-proxy/TVListingsProxy/init.json
+* http://epgservices.sky.com/tvlistings-proxy/TVListingsProxy/tvlistings.json?detail={detail=1,2}&dur={duration}&time={yyyymmddhhmm}&channels={channel,channel...}
