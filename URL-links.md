@@ -6,3 +6,5 @@
 * http://epgservices.sky.com/4.3.0/api/2.0/region/xml/{region}/{channel}
 * https://awk.epgsky.com/hawk/linear/schedule/{YYYYMMDD}/{ch-id1,...}
 * https://production-retriever.herokuapp.com/data/programme:{guid}?serviceIds={sid}&bouquet={bid}
+* http://awk.epgsky.com/hawk/ondemand/4/0/cataloguebookmark/HPCATCHUP
+* http://entity.de.search.sky.com/entity/search/v1/SKYQGO/HOMEPAGE/4/0/user/programme/582acc20-bd51-4229-8841-5205a32c68ae?src=svod&src=cup&src=ott
